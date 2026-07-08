@@ -1,0 +1,2 @@
+# LULC-Dynamics-and-Air-Pollutants-Spatio-Temporal-Assessment-of-Delhi-over-a-Decade.
+The study employs a dataset (2015–2025) of ground-level concentrations for SO₂,NO₂,CO,O₃,NH₃,PM₂.₅ and PM₁₀ sourced from CPCB's CAAQMS portal. Spatial distribution patterns were mapped through IDW interpolation within QGIS environment. Spectral indices, the NDVI &amp; NDBI were computed annually from Landsat 8/9 satellite imagery processed via GEE.
